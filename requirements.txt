@@ -1,0 +1,4 @@
+assemblyai
+click
+rich
+python-dotenv
